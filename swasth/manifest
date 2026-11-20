@@ -2,7 +2,7 @@
   "body": {
     "schema": 1,
     "appId": "swasth",
-    "generatedAt": 1794776409859,
+    "generatedAt": 1795136440243,
     "ttlSeconds": 31536000,
     "packs": [
       {
@@ -735,9 +735,91 @@
             "sha256": "e7a3b1a945362119886560a1fb80d51f69acb68c8594a62fb244ae0a2ee301de"
           }
         ]
+      },
+      {
+        "id": "tts-heart",
+        "version": "1.0.0",
+        "title": "Swasth voice on device (Heart, Alpha, Omega)",
+        "description": "Swasth's own voice reads aloud on your device: Heart in English, Alpha or Omega in Hindi. Nothing you hear is sent anywhere.",
+        "runtime": "wasm",
+        "minRamMb": 3072,
+        "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+        "files": [
+          {
+            "name": "config.json",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/config.json",
+            "bytes": 44,
+            "sha256": "11f8c338ad054881afb9b4a066097615feccfe72b764527deba029bae80b32a4"
+          },
+          {
+            "name": "tokenizer.json",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/tokenizer.json",
+            "bytes": 3497,
+            "sha256": "1ae4ed908fa6211c8befcc7312bd9a4317d8d24aba015f4ca336e89759eabe52"
+          },
+          {
+            "name": "model_quantized.onnx",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/onnx/model_quantized.onnx",
+            "bytes": 92361116,
+            "sha256": "064f5d7d86df475cd82513a928cc5f551d08b333f0ead4ff912d0afeaedba376"
+          },
+          {
+            "name": "af_heart.bin",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/af_heart.bin",
+            "bytes": 522240,
+            "sha256": "db02ea621484457d526889491bc04f8880e2da9430d39177740a761367730f9f"
+          },
+          {
+            "name": "hf_alpha.bin",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/hf_alpha.bin",
+            "bytes": 522240,
+            "sha256": "2733bd9d83934fa0b6e3aee5979c9b7ebfd03ca5229c7d01d726b3b2a421b6df"
+          },
+          {
+            "name": "hm_omega.bin",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/hm_omega.bin",
+            "bytes": 522240,
+            "sha256": "bd4e1b8134f0a63bbd3604cbb5bd073af323e9a6057eb1c4974c8918671101e0"
+          },
+          {
+            "name": "us_gold.json",
+            "url": "https://raw.githubusercontent.com/LaxharTech/orgoai-registry/9c949de427a70e7ce882205a1c46267ada39d9e6/kokoro/us_gold.json",
+            "bytes": 3000469,
+            "sha256": "b84ec15fb9726bd3b02ab0c41544d7bafdbabd9f439bb867663b9516e1c8168f"
+          },
+          {
+            "name": "us_silver.json",
+            "url": "https://raw.githubusercontent.com/LaxharTech/orgoai-registry/9c949de427a70e7ce882205a1c46267ada39d9e6/kokoro/us_silver.json",
+            "bytes": 3099517,
+            "sha256": "1d0e5cec594081bde923e134684a9640fbf0a7f00563f02b9fc15c5e7c629252"
+          }
+        ]
+      },
+      {
+        "id": "vision-device",
+        "version": "1.0.0",
+        "title": "Photo model",
+        "description": "Reads photos of your food on this device, without sending them anywhere (Qwen2.5-VL 3B). Phone and desktop apps with 8 GB of memory.",
+        "runtime": "native",
+        "minRamMb": 7000,
+        "model": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF",
+        "files": [
+          {
+            "name": "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+            "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+            "bytes": 1929901056,
+            "sha256": "d535a4cf1678f705280566912021372889afa453af9bcaa96f1c5c41ffc44fad"
+          },
+          {
+            "name": "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+            "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+            "bytes": 844757728,
+            "sha256": "c7609ea8a49f41cebc363d84ad1c0b5cea9a963641b4f95c0cee75a31dce5061"
+          }
+        ]
       }
     ]
   },
-  "signature": "e2IhynrlhTgnufoF-qBV8VTsUcS0dfWZQLdTKHBTupPBej3XnyFGfMuw9WvTCrlRP5Q33zVNEmVXKhymdiWrCg",
+  "signature": "Lpv4T-avYwAM_iA0CeCeGjAY5jYxcziL1wjrViu5J195w9RttjJ04QYad-fw4e7tDNsuIAUHVwuG-6t38095Dw",
   "keyId": "orgoai-2026"
 }
