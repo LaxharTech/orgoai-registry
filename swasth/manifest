@@ -2,7 +2,7 @@
   "body": {
     "schema": 1,
     "appId": "swasth",
-    "generatedAt": 1795136440243,
+    "generatedAt": 1796400571573,
     "ttlSeconds": 31536000,
     "packs": [
       {
@@ -817,9 +817,43 @@
             "sha256": "c7609ea8a49f41cebc363d84ad1c0b5cea9a963641b4f95c0cee75a31dce5061"
           }
         ]
+      },
+      {
+        "id": "text-qwen3-small",
+        "version": "1.0.0",
+        "title": "Qwen3-1.7B on-device chat",
+        "description": "Optional Q4_K_M text model for compatible devices.",
+        "runtime": "native",
+        "minRamMb": 8192,
+        "model": "ggml-org/Qwen3-1.7B-GGUF",
+        "files": [
+          {
+            "name": "Qwen3-1.7B-Q4_K_M.gguf",
+            "url": "https://huggingface.co/ggml-org/Qwen3-1.7B-GGUF/resolve/daeb8e2d528a760970442092f6bf1e55c3b659eb/Qwen3-1.7B-Q4_K_M.gguf",
+            "bytes": 1282439264,
+            "sha256": "45dccb18dffd4b5d84bae9c3d327e86406e6a967243b3378a232b923c34fb36e"
+          }
+        ]
+      },
+      {
+        "id": "text-qwen3-advanced",
+        "version": "1.0.0",
+        "title": "Qwen3-4B on-device chat",
+        "description": "Optional Q4_K_M text model for compatible devices.",
+        "runtime": "native",
+        "minRamMb": 12288,
+        "model": "Qwen/Qwen3-4B-GGUF",
+        "files": [
+          {
+            "name": "Qwen3-4B-Q4_K_M.gguf",
+            "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/a9a60d009fa7ff9606305047c2bf77ac25dbec49/Qwen3-4B-Q4_K_M.gguf",
+            "bytes": 2497280256,
+            "sha256": "a308300b019a43b05656c3f11aff2710a842f91f384928e67b06e46df82c45ec"
+          }
+        ]
       }
     ]
   },
-  "signature": "Lpv4T-avYwAM_iA0CeCeGjAY5jYxcziL1wjrViu5J195w9RttjJ04QYad-fw4e7tDNsuIAUHVwuG-6t38095Dw",
+  "signature": "uBXL7mG4uIM2RbvhIF2MBlml5xAHGd49SeO1hEhTeS1ryaxwyx9P54NL1klgYyQKwytdmE6DFt5OJyBE8lt5Dg",
   "keyId": "orgoai-2026"
 }

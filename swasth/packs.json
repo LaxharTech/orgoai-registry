@@ -664,6 +664,89 @@
      "path": "../weights/qwen2.5-vl-3b/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf"
     }
    ]
+  },
+  {
+   "id": "text-qwen3-small",
+   "version": "1.0.0",
+   "title": "Qwen3-1.7B on-device chat",
+   "description": "Optional Q4_K_M text model for compatible devices.",
+   "runtime": "native",
+   "minRamMb": 8192,
+   "model": "ggml-org/Qwen3-1.7B-GGUF",
+   "files": [
+    {
+     "name": "Qwen3-1.7B-Q4_K_M.gguf",
+     "url": "https://huggingface.co/ggml-org/Qwen3-1.7B-GGUF/resolve/daeb8e2d528a760970442092f6bf1e55c3b659eb/Qwen3-1.7B-Q4_K_M.gguf",
+     "path": "../weights/text-qwen3-small/Qwen3-1.7B-Q4_K_M.gguf"
+    }
+   ]
+  },
+  {
+   "id": "text-qwen3-advanced",
+   "version": "1.0.0",
+   "title": "Qwen3-4B on-device chat",
+   "description": "Optional Q4_K_M text model for compatible devices.",
+   "runtime": "native",
+   "minRamMb": 12288,
+   "model": "Qwen/Qwen3-4B-GGUF",
+   "files": [
+    {
+     "name": "Qwen3-4B-Q4_K_M.gguf",
+     "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/a9a60d009fa7ff9606305047c2bf77ac25dbec49/Qwen3-4B-Q4_K_M.gguf",
+     "path": "../weights/text-qwen3-advanced/Qwen3-4B-Q4_K_M.gguf"
+    }
+   ]
+  },
+  {
+   "id": "tts-heart",
+   "version": "1.0.0",
+   "title": "Swasth voice on device (Heart, Alpha, Omega)",
+   "description": "Swasth's own voice reads aloud on your device: Heart in English, Alpha or Omega in Hindi. Nothing you hear is sent anywhere.",
+   "runtime": "wasm",
+   "minRamMb": 3072,
+   "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+   "files": [
+    {
+     "name": "config.json",
+     "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/config.json",
+     "path": "../weights/tts-heart/config.json"
+    },
+    {
+     "name": "tokenizer.json",
+     "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/tokenizer.json",
+     "path": "../weights/tts-heart/tokenizer.json"
+    },
+    {
+     "name": "model_quantized.onnx",
+     "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/onnx/model_quantized.onnx",
+     "path": "../weights/tts-heart/model_quantized.onnx"
+    },
+    {
+     "name": "af_heart.bin",
+     "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/af_heart.bin",
+     "path": "../weights/tts-heart/af_heart.bin"
+    },
+    {
+     "name": "hf_alpha.bin",
+     "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/hf_alpha.bin",
+     "path": "../weights/tts-heart/hf_alpha.bin"
+    },
+    {
+     "name": "hm_omega.bin",
+     "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/hm_omega.bin",
+     "path": "../weights/tts-heart/hm_omega.bin"
+    },
+    {
+     "name": "us_gold.json",
+     "url": "https://raw.githubusercontent.com/LaxharTech/orgoai-registry/9c949de427a70e7ce882205a1c46267ada39d9e6/kokoro/us_gold.json",
+     "path": "../weights/tts-heart/us_gold.json"
+    },
+    {
+     "name": "us_silver.json",
+     "url": "https://raw.githubusercontent.com/LaxharTech/orgoai-registry/9c949de427a70e7ce882205a1c46267ada39d9e6/kokoro/us_silver.json",
+     "path": "../weights/tts-heart/us_silver.json"
+    }
+   ]
   }
  ]
 }
