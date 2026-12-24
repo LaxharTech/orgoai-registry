@@ -2,7 +2,7 @@
   "body": {
     "schema": 1,
     "appId": "swasth",
-    "generatedAt": 1796400571573,
+    "generatedAt": 1798138494081,
     "ttlSeconds": 31536000,
     "packs": [
       {
@@ -851,9 +851,35 @@
             "sha256": "a308300b019a43b05656c3f11aff2710a842f91f384928e67b06e46df82c45ec"
           }
         ]
+      },
+      {
+        "id": "gemma-4-e2b",
+        "version": "1.0.0",
+        "title": "Gemma 4 E2B",
+        "description": "Needs Swasth 2.32 or later. Private AI on this device: chat, photos and voice, without internet.",
+        "runtime": "native",
+        "format": "litertlm",
+        "modalities": [
+          "text",
+          "image",
+          "audio"
+        ],
+        "minRuntimeVersion": "0.21.0",
+        "licence": "Apache-2.0",
+        "minRamMb": 4096,
+        "model": "litert-community/gemma-4-E2B-it-litert-lm",
+        "files": [
+          {
+            "name": "gemma-4-E2B-it.litertlm",
+            "url": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/ee5aff3ceb300961612fa38b314dd4ff8dfabea0/gemma-4-E2B-it.litertlm",
+            "bytes": 2481831936,
+            "sha256": "e4fceb655b4efe66cf3488bc0119faac7a9378ef3433943f8223fd99dd727655",
+            "chunkBytes": 8388608
+          }
+        ]
       }
     ]
   },
-  "signature": "uBXL7mG4uIM2RbvhIF2MBlml5xAHGd49SeO1hEhTeS1ryaxwyx9P54NL1klgYyQKwytdmE6DFt5OJyBE8lt5Dg",
+  "signature": "Ba8dSQwOtsRPysoNFG-7YzLGKUhkpKRYYmTHdmGIVUxu9bBvsTocM8QrOlfC0SBjdfG-XaWXVMeo3HBvhgtNAw",
   "keyId": "orgoai-2026"
 }
