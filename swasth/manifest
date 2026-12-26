@@ -2,56 +2,9 @@
   "body": {
     "schema": 1,
     "appId": "swasth",
-    "generatedAt": 1798138494081,
+    "generatedAt": 1798269652407,
     "ttlSeconds": 31536000,
     "packs": [
-      {
-        "id": "core-text",
-        "version": "1.2.0",
-        "title": "Core text",
-        "description": "Writing assistant and smart replies. Runs entirely on your device.",
-        "runtime": "wasm",
-        "minRamMb": 2048,
-        "model": "Xenova/LaMini-Flan-T5-77M",
-        "files": [
-          {
-            "name": "config.json",
-            "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/ac7ed8dcdab558daa9d648678e8545a919a81f85/config.json",
-            "bytes": 1537,
-            "sha256": "0d7bf6d62e50e6457ac12a159eb81f9d8e6f84cc06f55b73c6d9668924def2f6"
-          },
-          {
-            "name": "tokenizer.json",
-            "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/ac7ed8dcdab558daa9d648678e8545a919a81f85/tokenizer.json",
-            "bytes": 2422262,
-            "sha256": "c33c0ac0bab6140edc14bee9571fedb1a10e768e5f9f6f95ae3ddce45c9b4f6e"
-          },
-          {
-            "name": "tokenizer_config.json",
-            "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/ac7ed8dcdab558daa9d648678e8545a919a81f85/tokenizer_config.json",
-            "bytes": 2457,
-            "sha256": "40751e9b2c178b7aea1214003345a8a21f29946a817b987a56925883651ca766"
-          },
-          {
-            "name": "generation_config.json",
-            "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/ac7ed8dcdab558daa9d648678e8545a919a81f85/generation_config.json",
-            "bytes": 147,
-            "sha256": "489e064f497b61ac030b1af4f0f45cacf7db412dc0b868764ba4e94a1875fb6f"
-          },
-          {
-            "name": "encoder_model_quantized.onnx",
-            "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/ac7ed8dcdab558daa9d648678e8545a919a81f85/onnx/encoder_model_quantized.onnx",
-            "bytes": 35759128,
-            "sha256": "0239455518e19108a1dd3f1ab9e86929dd09235a42c51b06c00c8904708a11fc"
-          },
-          {
-            "name": "decoder_model_merged_quantized.onnx",
-            "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/ac7ed8dcdab558daa9d648678e8545a919a81f85/onnx/decoder_model_merged_quantized.onnx",
-            "bytes": 59339330,
-            "sha256": "bee6285135afeb65b194601b94355b2d84bd8a9f2c5a23cac6c7ddafe6983a38"
-          }
-        ]
-      },
       {
         "id": "speech",
         "version": "1.0.0",
@@ -102,112 +55,6 @@
             "url": "https://huggingface.co/Xenova/whisper-base/resolve/64da57285918e20ea79ea5c88eed7197933abaa8/onnx/decoder_model_merged_quantized.onnx",
             "bytes": 53707539,
             "sha256": "b9f0d1fda4d69fdc5568b87bd4f6f6ffa66f16c8c2ec64de3dee62c4715fb439"
-          }
-        ]
-      },
-      {
-        "id": "tts-en",
-        "version": "1.0.0",
-        "title": "Read aloud (English)",
-        "description": "Hear a message spoken, on device (English). Runs entirely on your device.",
-        "runtime": "wasm",
-        "minRamMb": 2048,
-        "model": "Xenova/mms-tts-eng",
-        "files": [
-          {
-            "name": "config.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/3f8955a2adbd6487ce57420620d4916de22b9dac/config.json",
-            "bytes": 1656,
-            "sha256": "5e9e7d12679a47e93af15aeb2b235e3604f2967dca8242ec75725434442c7824"
-          },
-          {
-            "name": "tokenizer.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/3f8955a2adbd6487ce57420620d4916de22b9dac/tokenizer.json",
-            "bytes": 2107,
-            "sha256": "ad6614c664b37aa3bcdd0e2a4963f3a50c034b40e3d0db46327b1fb5b1694749"
-          },
-          {
-            "name": "tokenizer_config.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/3f8955a2adbd6487ce57420620d4916de22b9dac/tokenizer_config.json",
-            "bytes": 623,
-            "sha256": "2b67a87a23aca04dc43254799881ef0e12d06b66f4f0a0ba6b264556adc2f491"
-          },
-          {
-            "name": "vocab.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/3f8955a2adbd6487ce57420620d4916de22b9dac/vocab.json",
-            "bytes": 413,
-            "sha256": "cb2a206ad823f474b0689961ddd68bfa38fa60611e4137cfc367f51216c570fb"
-          },
-          {
-            "name": "special_tokens_map.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/3f8955a2adbd6487ce57420620d4916de22b9dac/special_tokens_map.json",
-            "bytes": 47,
-            "sha256": "2925878f1e4459e69a68b78970003bd6cbdd4f77b6c4a85f113a49daba237a96"
-          },
-          {
-            "name": "added_tokens.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/3f8955a2adbd6487ce57420620d4916de22b9dac/added_tokens.json",
-            "bytes": 18,
-            "sha256": "aa4f68ab17a0c30139bb4598c7a7cb1f6674d51154e6c9f905c43574f50b8885"
-          },
-          {
-            "name": "model_quantized.onnx",
-            "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/3f8955a2adbd6487ce57420620d4916de22b9dac/onnx/model_quantized.onnx",
-            "bytes": 38361643,
-            "sha256": "4951b84b1a9957e0b4f199210e4a0c6f4ab4cf021ac3788e6576c383c9333f6d"
-          }
-        ]
-      },
-      {
-        "id": "tts-hin",
-        "version": "1.0.0",
-        "title": "Read aloud (Hindi)",
-        "description": "Hear text spoken in Hindi, on device. Runs entirely on your device.",
-        "runtime": "wasm",
-        "minRamMb": 2048,
-        "model": "Xenova/mms-tts-hin",
-        "files": [
-          {
-            "name": "config.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/3fc18cc9d5ce10023fb0d22e8339e318fdcae9d9/config.json",
-            "bytes": 1656,
-            "sha256": "75b5ac58ff1b4efcef0156009ee41562c19a8b6f467b742f97bc6619d38dfa3c"
-          },
-          {
-            "name": "tokenizer.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/3fc18cc9d5ce10023fb0d22e8339e318fdcae9d9/tokenizer.json",
-            "bytes": 3460,
-            "sha256": "6201b7d413f217a895945f68316c14830768d6fdfb24b54a82066541f5be8af2"
-          },
-          {
-            "name": "tokenizer_config.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/3fc18cc9d5ce10023fb0d22e8339e318fdcae9d9/tokenizer_config.json",
-            "bytes": 654,
-            "sha256": "33b6852557a22913f80e1f60ea11543571d5838eee6a8053d372619e2620b64e"
-          },
-          {
-            "name": "vocab.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/3fc18cc9d5ce10023fb0d22e8339e318fdcae9d9/vocab.json",
-            "bytes": 907,
-            "sha256": "3e7cf9aad629db11ac424fbd4e4d2215c9f19ea5f4c7f2b8c8696aa89b90a28b"
-          },
-          {
-            "name": "special_tokens_map.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/3fc18cc9d5ce10023fb0d22e8339e318fdcae9d9/special_tokens_map.json",
-            "bytes": 49,
-            "sha256": "033b4fdaa3899a6d1a1b0d56b5e0aca68686c826148e22659881871e715290ae"
-          },
-          {
-            "name": "added_tokens.json",
-            "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/3fc18cc9d5ce10023fb0d22e8339e318fdcae9d9/added_tokens.json",
-            "bytes": 18,
-            "sha256": "feb24d4f39cbdde745172b6ec7f529ff86545977e1c8898239ae3385be5c055e"
-          },
-          {
-            "name": "model_quantized.onnx",
-            "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/3fc18cc9d5ce10023fb0d22e8339e318fdcae9d9/onnx/model_quantized.onnx",
-            "bytes": 38368171,
-            "sha256": "65b7e8f56c83b1644599571ceb99f354547fc3b7d32058c25a3e11125ad8f7e2"
           }
         ]
       },
@@ -796,29 +643,6 @@
         ]
       },
       {
-        "id": "vision-device",
-        "version": "1.0.0",
-        "title": "Photo model",
-        "description": "Reads photos of your food on this device, without sending them anywhere (Qwen2.5-VL 3B). Phone and desktop apps with 8 GB of memory.",
-        "runtime": "native",
-        "minRamMb": 7000,
-        "model": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF",
-        "files": [
-          {
-            "name": "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
-            "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
-            "bytes": 1929901056,
-            "sha256": "d535a4cf1678f705280566912021372889afa453af9bcaa96f1c5c41ffc44fad"
-          },
-          {
-            "name": "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
-            "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
-            "bytes": 844757728,
-            "sha256": "c7609ea8a49f41cebc363d84ad1c0b5cea9a963641b4f95c0cee75a31dce5061"
-          }
-        ]
-      },
-      {
         "id": "text-qwen3-small",
         "version": "1.0.0",
         "title": "Qwen3-1.7B on-device chat",
@@ -880,6 +704,6 @@
       }
     ]
   },
-  "signature": "Ba8dSQwOtsRPysoNFG-7YzLGKUhkpKRYYmTHdmGIVUxu9bBvsTocM8QrOlfC0SBjdfG-XaWXVMeo3HBvhgtNAw",
+  "signature": "FVxxlZ3L5taHn0W49EN5Q9Kr25SRYhNTT5lLSnkMW0YgEuv-UmPF97yRPjfN_G4GqcDwpSmBLTjAWJHmpJ30Dg",
   "keyId": "orgoai-2026"
 }

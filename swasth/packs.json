@@ -1,47 +1,6 @@
 {
   "packs": [
     {
-      "id": "core-text",
-      "version": "1.2.0",
-      "title": "Core text",
-      "description": "Writing assistant and smart replies. Runs entirely on your device.",
-      "runtime": "wasm",
-      "minRamMb": 2048,
-      "model": "Xenova/LaMini-Flan-T5-77M",
-      "files": [
-        {
-          "name": "config.json",
-          "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/main/config.json",
-          "path": "../weights/config.json"
-        },
-        {
-          "name": "tokenizer.json",
-          "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/main/tokenizer.json",
-          "path": "../weights/tokenizer.json"
-        },
-        {
-          "name": "tokenizer_config.json",
-          "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/main/tokenizer_config.json",
-          "path": "../weights/tokenizer_config.json"
-        },
-        {
-          "name": "generation_config.json",
-          "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/main/generation_config.json",
-          "path": "../weights/generation_config.json"
-        },
-        {
-          "name": "encoder_model_quantized.onnx",
-          "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/main/onnx/encoder_model_quantized.onnx",
-          "path": "../weights/encoder_model_quantized.onnx"
-        },
-        {
-          "name": "decoder_model_merged_quantized.onnx",
-          "url": "https://huggingface.co/Xenova/LaMini-Flan-T5-77M/resolve/main/onnx/decoder_model_merged_quantized.onnx",
-          "path": "../weights/decoder_model_merged_quantized.onnx"
-        }
-      ]
-    },
-    {
       "id": "speech",
       "version": "1.0.0",
       "title": "Speech to text",
@@ -84,98 +43,6 @@
           "name": "decoder_model_merged_quantized.onnx",
           "url": "https://huggingface.co/Xenova/whisper-base/resolve/main/onnx/decoder_model_merged_quantized.onnx",
           "path": "../weights/whisper-base/decoder_model_merged_quantized.onnx"
-        }
-      ]
-    },
-    {
-      "id": "tts-en",
-      "version": "1.0.0",
-      "title": "Read aloud (English)",
-      "description": "Hear a message spoken, on device (English). Runs entirely on your device.",
-      "runtime": "wasm",
-      "minRamMb": 2048,
-      "model": "Xenova/mms-tts-eng",
-      "files": [
-        {
-          "name": "config.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/main/config.json",
-          "path": "../weights/mms-tts-eng/config.json"
-        },
-        {
-          "name": "tokenizer.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/main/tokenizer.json",
-          "path": "../weights/mms-tts-eng/tokenizer.json"
-        },
-        {
-          "name": "tokenizer_config.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/main/tokenizer_config.json",
-          "path": "../weights/mms-tts-eng/tokenizer_config.json"
-        },
-        {
-          "name": "vocab.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/main/vocab.json",
-          "path": "../weights/mms-tts-eng/vocab.json"
-        },
-        {
-          "name": "special_tokens_map.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/main/special_tokens_map.json",
-          "path": "../weights/mms-tts-eng/special_tokens_map.json"
-        },
-        {
-          "name": "added_tokens.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/main/added_tokens.json",
-          "path": "../weights/mms-tts-eng/added_tokens.json"
-        },
-        {
-          "name": "model_quantized.onnx",
-          "url": "https://huggingface.co/Xenova/mms-tts-eng/resolve/main/onnx/model_quantized.onnx",
-          "path": "../weights/mms-tts-eng/model_quantized.onnx"
-        }
-      ]
-    },
-    {
-      "id": "tts-hin",
-      "version": "1.0.0",
-      "title": "Read aloud (Hindi)",
-      "description": "Hear text spoken in Hindi, on device. Runs entirely on your device.",
-      "runtime": "wasm",
-      "minRamMb": 2048,
-      "model": "Xenova/mms-tts-hin",
-      "files": [
-        {
-          "name": "config.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/main/config.json",
-          "path": "../weights/mms-tts-hin/config.json"
-        },
-        {
-          "name": "tokenizer.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/main/tokenizer.json",
-          "path": "../weights/mms-tts-hin/tokenizer.json"
-        },
-        {
-          "name": "tokenizer_config.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/main/tokenizer_config.json",
-          "path": "../weights/mms-tts-hin/tokenizer_config.json"
-        },
-        {
-          "name": "vocab.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/main/vocab.json",
-          "path": "../weights/mms-tts-hin/vocab.json"
-        },
-        {
-          "name": "special_tokens_map.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/main/special_tokens_map.json",
-          "path": "../weights/mms-tts-hin/special_tokens_map.json"
-        },
-        {
-          "name": "added_tokens.json",
-          "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/main/added_tokens.json",
-          "path": "../weights/mms-tts-hin/added_tokens.json"
-        },
-        {
-          "name": "model_quantized.onnx",
-          "url": "https://huggingface.co/Xenova/mms-tts-hin/resolve/main/onnx/model_quantized.onnx",
-          "path": "../weights/mms-tts-hin/model_quantized.onnx"
         }
       ]
     },
@@ -641,27 +508,6 @@
           "name": "vision_encoder_quantized.onnx",
           "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/onnx/vision_encoder_quantized.onnx",
           "path": "../weights/smolvlm-500m/onnx/vision_encoder_quantized.onnx"
-        }
-      ]
-    },
-    {
-      "id": "vision-device",
-      "version": "1.0.0",
-      "title": "Photo model",
-      "description": "Reads photos of your food on this device, without sending them anywhere (Qwen2.5-VL 3B). Phone and desktop apps with 8 GB of memory.",
-      "runtime": "native",
-      "minRamMb": 7000,
-      "model": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF",
-      "files": [
-        {
-          "name": "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
-          "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
-          "path": "../weights/qwen2.5-vl-3b/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf"
-        },
-        {
-          "name": "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
-          "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
-          "path": "../weights/qwen2.5-vl-3b/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf"
         }
       ]
     },
