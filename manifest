@@ -2,7 +2,7 @@
   "body": {
     "schema": 1,
     "appId": "orgochat",
-    "generatedAt": 1798324150841,
+    "generatedAt": 1798445756819,
     "ttlSeconds": 31536000,
     "packs": [
       {
@@ -236,42 +236,6 @@
         ]
       },
       {
-        "id": "text-desktop",
-        "version": "1.0.0",
-        "title": "Desktop text model",
-        "description": "A larger, higher-quality writing model for the desktop app (Qwen2.5-1.5B). Runs natively on your device.",
-        "runtime": "native",
-        "minRamMb": 6144,
-        "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
-        "files": [
-          {
-            "name": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
-            "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf",
-            "bytes": 1117320736,
-            "sha256": "83cdad6fd849cb777fc77b8a6008607e247a74a0f9c5886ef4869293e10ffad3"
-          }
-        ]
-      },
-      {
-        "id": "text-desktop-7b",
-        "version": "1.0.0",
-        "title": "Desktop text model (large)",
-        "description": "The largest writing model for the desktop app (Qwen2.5-7B). Noticeably better at long-form writing and following instructions. Runs natively on your device.",
-        "runtime": "native",
-        "minRamMb": 8192,
-        "minCpuCores": 6,
-        "deviceClass": "desktop",
-        "model": "bartowski/Qwen2.5-7B-Instruct-GGUF",
-        "files": [
-          {
-            "name": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
-            "url": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/main/Qwen2.5-7B-Instruct-Q4_K_M.gguf",
-            "bytes": 4683074240,
-            "sha256": "60622433447f736d09012580c3c1c2c2595299809c768f3a2fff0ef84a144e52"
-          }
-        ]
-      },
-      {
         "id": "vision",
         "version": "1.0.0",
         "title": "Image understanding",
@@ -491,71 +455,6 @@
         ]
       },
       {
-        "id": "vision-qa",
-        "version": "1.0.0",
-        "title": "Ask about images",
-        "description": "Answer a question about a photo or document — what a receipt totals, what a certificate says — entirely on your device. Reads meaning, not exact serial numbers: for character-exact IDs use text recognition.",
-        "runtime": "wasm",
-        "minRamMb": 4096,
-        "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
-        "files": [
-          {
-            "name": "config.json",
-            "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/config.json",
-            "bytes": 7339,
-            "sha256": "3984a4d1981fef3cadedb6be6c54bb5608556a7415c3dcd59b711f3c1e363128"
-          },
-          {
-            "name": "generation_config.json",
-            "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/generation_config.json",
-            "bytes": 136,
-            "sha256": "ed1328b42fb83e92c04b32cbe958d0f3f81212eaed7897a90bcfac4de24b323b"
-          },
-          {
-            "name": "preprocessor_config.json",
-            "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/preprocessor_config.json",
-            "bytes": 486,
-            "sha256": "f642253a633d8a9d3c501f5f6475005f1a472d3cfb0d76c46e709c9ea8502aab"
-          },
-          {
-            "name": "processor_config.json",
-            "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/processor_config.json",
-            "bytes": 68,
-            "sha256": "78f2ab7e389c27cf72ab1aa97a8158811bc99da784404693199c3ab7c0692a82"
-          },
-          {
-            "name": "tokenizer_config.json",
-            "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/tokenizer_config.json",
-            "bytes": 28249,
-            "sha256": "f908add8f75de0d23f1e3e54a309ccf41d5781907a92473bdac412e27214743a"
-          },
-          {
-            "name": "tokenizer.json",
-            "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/tokenizer.json",
-            "bytes": 3548256,
-            "sha256": "88505e1a34e8e4b89945dfc4e31d3ea7e76f41879e772a8bee11ea67b69650e5"
-          },
-          {
-            "name": "decoder_model_merged_q4.onnx",
-            "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/onnx/decoder_model_merged_q4.onnx",
-            "bytes": 229119140,
-            "sha256": "9b1e393fca6107a825b97917907d12c3b9b71cf71d42bad17824426b591b317a"
-          },
-          {
-            "name": "embed_tokens_fp16.onnx",
-            "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/onnx/embed_tokens_fp16.onnx",
-            "bytes": 94617986,
-            "sha256": "7e0207baa2aff50551efe92356f31de7b8cce9cfee66d590a860a64fac711eae"
-          },
-          {
-            "name": "vision_encoder_quantized.onnx",
-            "url": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/resolve/main/onnx/vision_encoder_quantized.onnx",
-            "bytes": 98966563,
-            "sha256": "e7a3b1a945362119886560a1fb80d51f69acb68c8594a62fb244ae0a2ee301de"
-          }
-        ]
-      },
-      {
         "id": "gemma-4-e2b",
         "version": "1.0.0",
         "title": "Gemma 4 E2B",
@@ -580,9 +479,68 @@
             "chunkBytes": 8388608
           }
         ]
+      },
+      {
+        "id": "tts-heart",
+        "version": "1.0.0",
+        "title": "Heart voice",
+        "description": "OrgoAI answers aloud on this device, in English and Hindi. Nothing you hear is sent anywhere.",
+        "runtime": "wasm",
+        "minRamMb": 3072,
+        "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+        "files": [
+          {
+            "name": "config.json",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/config.json",
+            "bytes": 44,
+            "sha256": "11f8c338ad054881afb9b4a066097615feccfe72b764527deba029bae80b32a4"
+          },
+          {
+            "name": "tokenizer.json",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/tokenizer.json",
+            "bytes": 3497,
+            "sha256": "1ae4ed908fa6211c8befcc7312bd9a4317d8d24aba015f4ca336e89759eabe52"
+          },
+          {
+            "name": "model_quantized.onnx",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/onnx/model_quantized.onnx",
+            "bytes": 92361116,
+            "sha256": "064f5d7d86df475cd82513a928cc5f551d08b333f0ead4ff912d0afeaedba376"
+          },
+          {
+            "name": "af_heart.bin",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/af_heart.bin",
+            "bytes": 522240,
+            "sha256": "db02ea621484457d526889491bc04f8880e2da9430d39177740a761367730f9f"
+          },
+          {
+            "name": "hf_alpha.bin",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/hf_alpha.bin",
+            "bytes": 522240,
+            "sha256": "2733bd9d83934fa0b6e3aee5979c9b7ebfd03ca5229c7d01d726b3b2a421b6df"
+          },
+          {
+            "name": "hm_omega.bin",
+            "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/hm_omega.bin",
+            "bytes": 522240,
+            "sha256": "bd4e1b8134f0a63bbd3604cbb5bd073af323e9a6057eb1c4974c8918671101e0"
+          },
+          {
+            "name": "us_gold.json",
+            "url": "https://raw.githubusercontent.com/LaxharTech/orgoai-registry/9c949de427a70e7ce882205a1c46267ada39d9e6/kokoro/us_gold.json",
+            "bytes": 3000469,
+            "sha256": "b84ec15fb9726bd3b02ab0c41544d7bafdbabd9f439bb867663b9516e1c8168f"
+          },
+          {
+            "name": "us_silver.json",
+            "url": "https://raw.githubusercontent.com/LaxharTech/orgoai-registry/9c949de427a70e7ce882205a1c46267ada39d9e6/kokoro/us_silver.json",
+            "bytes": 3099517,
+            "sha256": "1d0e5cec594081bde923e134684a9640fbf0a7f00563f02b9fc15c5e7c629252"
+          }
+        ]
       }
     ]
   },
-  "signature": "2g6R1W43QoO5pcBHjiVfB26-vpR5ItjjGfwmi9I1ZeukcQMsNJSSDp2esKWO2vo7rktqgyeJGpnE1QUCA8epDg",
+  "signature": "C5r2cq2ePKwJGHSAbivatHb0dXJPi7a32z8vG5PiWyE41KPcbMayGKVQWOUmv6X7F4XBi-pDciepVfJig5VdCQ",
   "keyId": "orgoai-2026"
 }
